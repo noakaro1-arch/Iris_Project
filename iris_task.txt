@@ -1,0 +1,4 @@
+Build a machine learning classification model for the Iris dataset.
+1. Split data into 80% training and 20% testing.
+2. Train the model and minimize MSE error.
+3. Output: Accuracy score, a 4x4 Confusion Matrix, and a convergence graph showing error reduction over iterations.
